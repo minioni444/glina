@@ -1,12 +1,4 @@
-/* =========================================================
-   «Глина» — общий JS
-   1) Мобильное меню (не входит в 3 обязательные функции)
-   2) Фильтр мастер-классов        (classes.html)
-   3) Калькулятор стоимости        (prices.html)
-   4) Корзина изделий              (shop.html)
-   ========================================================= */
-
-/* ---------- 1. Мобильное меню ---------- */
+/* 1. Мобильное меню */
 document.addEventListener('DOMContentLoaded', function () {
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.main-nav');
@@ -18,14 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-/* =========================================================
-   2. ФИЛЬТР МАСТЕР-КЛАССОВ
-   Вход: уровень (select), дата (input date)
-   Правило: показываем карточки, где уровень совпадает
-            (или выбран «любой») И дата >= выбранной.
-   Результат: видимые карточки + счётчик.
-   Ошибка: нет совпадений → сообщение + кнопка сброса.
-   ========================================================= */
+/* 2. ФИЛЬТР МАСТЕР-КЛАССОВ */
 function initClassFilter() {
   const levelSel = document.getElementById('filter-level');
   const dateInp = document.getElementById('filter-date');
@@ -71,14 +56,7 @@ function initClassFilter() {
   applyFilter();
 }
 
-/* =========================================================
-   3. КАЛЬКУЛЯТОР СТОИМОСТИ
-   Формула: итог = цена МК * кол-во человек
-            (если человек >= 6 — скидка 10% как группа)
-   Вход: выбор МК (select с data-price), число человек
-   Результат: сумма, разбивка
-   Ошибка: пусто / не число / <1 / >8 → сообщение, сумма не считается
-   ========================================================= */
+/* 3. КАЛЬКУЛЯТОР СТОИМОСТИ */
 function initCalculator() {
   const mkSel = document.getElementById('calc-mk');
   const peopleInp = document.getElementById('calc-people');
@@ -125,14 +103,7 @@ function initCalculator() {
   calc();
 }
 
-/* =========================================================
-   4. КОРЗИНА ИЗДЕЛИЙ
-   Хранение: localStorage, ключ 'glina_cart'
-   Формат: [{id, title, price, qty}]
-   Действия: добавить, +1, −1, удалить, очистить, «оформить»
-   Результат: строки товаров, подытог, итог, счётчики
-   Ошибка: пустая корзина → сообщение и ссылка в каталог
-   ========================================================= */
+/* 4. КОРЗИНА ИЗДЕЛИЙ */
 function initCart() {
   const list    = document.getElementById('cart-items');
   const footer  = document.getElementById('cart-footer');
@@ -261,7 +232,7 @@ function initCart() {
 
       // Короткая подсветка кнопки и сообщение
       const original = btn.textContent;
-      btn.textContent = '✓ Добавлено';
+      btn.textContent = 'Добавлено';
       btn.disabled = true;
       setTimeout(() => {
         btn.textContent = original;
@@ -307,9 +278,7 @@ function initCart() {
   render();
 }
 
-/* =========================================================
-   Запуск всех функций после загрузки страницы
-   ========================================================= */
+/* Запуск всех функций после загрузки страницы */
 document.addEventListener('DOMContentLoaded', function () {
   initClassFilter();
   initCalculator();
