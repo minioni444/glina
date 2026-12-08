@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты мастерской «Глина» — адрес, телефон, как добраться</title>
+<meta name="description" content="Контакты керамической мастерской «Глина»: адрес в Москве, телефон, режим работы, схема проезда и форма связи. Запишитесь на мастер-класс.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Гли<span>на</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="classes.html">Мастер-классы</a></li>
+        <li><a href="shop.html">Магазин</a></li>
+        <li><a href="prices.html">Цены</a></li>
+        <li><a href="blog.html">Статьи</a></li>
+        <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h1>Контакты</h1>
+      <p style="max-width:720px;color:var(--muted)">Приходите в мастерскую, пишите или звоните. Отвечаем в часы работы, обычно в течение часа.</p>
+    </div>
+  </section>
+
+  <!-- Контактные данные + карта -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start">
+
+        <div>
+          <h2>Как нас найти</h2>
+          <div class="features" style="grid-template-columns:1fr;gap:14px">
+            <div class="feature">
+              <b>Адрес</b>
+              Уфа, ул. Белякова, 25, вход со двора, 2 этаж
+            </div>
+            <div class="feature">
+              <b>Телефон</b>
+              <a href="tel:+79000000000">+7 900 000-00-00</a>
+            </div>
+            <div class="feature">
+              <b>Почта</b>
+              <a href="mailto:hello@glina.example">alexbash@glina.example</a>
+            </div>
+            <div class="feature">
+              <b>Режим работы</b>
+              Пн–Вс, 10:00–21:00. Мастер-классы — по расписанию.
+            </div>
+          </div>
+
+          <h2 style="margin-top:32px">Как добраться</h2>
+          <ul style="padding-left:22px;color:var(--muted)">
+            <li>Остановка «Пермская» — около 120 метров пешком.</li>
+            <li>Остановка «ТРЗ» — около 387 метров пешком.</li>
+            <li>Через остановку «Пермская» проходят автобусы 101, 230, 240, 251 и другие.</li>
+          </ul>
+        </div>
+
+<div>
+  <h2>Схема проезда</h2>
+
+  <div style="border-radius:14px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3;">
+    <iframe
+  src="https://www.openstreetmap.org/export/embed.html?bbox=55.94%2C54.73%2C55.97%2C54.76&layer=mapnik&marker=54.746%2C55.9568"
+  width="100%"
+  height="100%"
+  frameborder="0"
+  loading="lazy"
+  title="Карта Уфы — улица Белякова, 25"
+  style="border:0;display:block;width:100%;height:100%;">
+</iframe>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма связи -->
+  <section class="section">
+    <div class="container">
+      <div class="booking-card">
+        <h2 style="margin-top:0">Напишите нам</h2>
+        <p class="hint">Вопрос по мастер-классу, заказу или группе — оставьте сообщение, и мы ответим. Это учебная имитация: данные никуда не отправляются.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="c-name">Имя</label>
+            <input type="text" id="c-name" name="name" autocomplete="name" required>
+            <span class="field-error" id="c-err-name"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="c-contact">Телефон или почта</label>
+            <input type="text" id="c-contact" name="contact" placeholder="+7 900 000-00-00 или mail@example.ru" required>
+            <span class="field-error" id="c-err-contact"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="c-topic">Тема</label>
+            <select id="c-topic" name="topic">
+              <option value="class">Запись на мастер-класс</option>
+              <option value="order">Заказ изделия</option>
+              <option value="group">Группа или корпоратив</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="c-message">Сообщение</label>
+            <textarea id="c-message" name="message" rows="4" required placeholder="Например: хотим прийти вшестером 20 июня на лепку"></textarea>
+            <span class="field-error" id="c-err-message"></span>
+          </div>
+
+          <button class="btn btn--full" type="submit">Отправить сообщение</button>
+          <div id="contact-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Глина</h4>
+        <p>Керамическая мастерская: мастер-классы и изделия ручной работы.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <p><a href="classes.html">Мастер-классы</a><br>
+        <a href="shop.html">Магазин</a><br>
+        <a href="prices.html">Цены</a><br>
+        <a href="blog.html">Статьи</a></p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Уфа, ул. ул, Белякова, 25<br>
+        Пн–Вс, 10:00–21:00<br>
+        <a href="about.html">О мастерской</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Керамическая мастерская «Глина». Выполнили Алексеева Милена и Баширова Ниля</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+/* Проверка формы связи */
+document.addEventListener('DOMContentLoaded', function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('c-name');
+    const contact = document.getElementById('c-contact');
+    const message = document.getElementById('c-message');
+    const res = document.getElementById('contact-result');
+
+    const errName = document.getElementById('c-err-name');
+    const errContact = document.getElementById('c-err-contact');
+    const errMessage = document.getElementById('c-err-message');
+
+    errName.textContent = '';
+    errContact.textContent = '';
+    errMessage.textContent = '';
+
+    let ok = true;
+
+    if (name.value.trim().length < 2) {
+      errName.textContent = 'Укажите имя (минимум 2 буквы).';
+      ok = false;
+    }
+
+    const c = contact.value.trim();
+    const isPhone = /^[+]?[\d\s()-]{10,}$/.test(c);
+    const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c);
+    if (!isPhone && !isEmail) {
+      errContact.textContent = 'Введите телефон или почту в понятном формате.';
+      ok = false;
+    }
+
+    if (message.value.trim().length < 10) {
+      errMessage.textContent = 'Сообщение — минимум 10 символов.';
+      ok = false;
+    }
+
+    if (!ok) {
+      res.innerHTML = '<div class="notice notice--err">Проверьте поля и попробуйте снова.</div>';
+      return;
+    }
+
+    const topicSel = document.getElementById('c-topic');
+    const topicText = topicSel.options[topicSel.selectedIndex].text;
+
+    res.innerHTML =
+      '<div class="notice notice--ok">' +
+      'Сообщение принято . Тема: «' + topicText + '». ' +
+      'Мы бы ответили на ' + c + '.' +
+      '</div>';
+
+    form.reset();
+  });
+});
+</script>
+</body>
+</html>

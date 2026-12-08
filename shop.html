@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Магазин керамики ручной работы — кружки, тарелки, вазы | «Глина»</title>
+<meta name="description" content="Купить керамику ручной работы: кружки, тарелки, вазы. Цены, состав глазури, доставка. Корзина и заказ онлайн.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Гли<span>на</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="classes.html">Мастер-классы</a></li>
+        <li><a href="shop.html" aria-current="page">Магазин</a></li>
+        <li><a href="prices.html">Цены</a></li>
+        <li><a href="blog.html">Статьи</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" style="padding-bottom:24px">
+    <div class="container">
+      <div class="shop-head">
+        <div>
+          <h1>Магазин изделий</h1>
+          <p style="max-width:600px;color:var(--muted);margin:0">
+            Керамика ручной работы: кружки, тарелки, вазы. Пищевая глазурь, безопасный обжиг.
+          </p>
+        </div>
+      
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" style="padding-top:0">
+    <div class="container shop-layout">
+
+
+      <div class="shop-catalog" id="catalog">
+        <div class="section-head" style="margin-bottom:20px">
+          <h2>Каталог</h2>
+        </div>
+
+        <div class="grid grid-3">
+
+          <article class="card">
+          <img src="img/Керамическая кружка песочного цвета.jpg" alt="Керамическая кружка песочного цвета" width="400" height="250">
+          <div class="card-body">
+            <h3>Кружка «Песок»</h3>
+            <p class="meta">300 мл, пищевая глазурь</p>
+            <p class="price">1 200 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="mug" data-title="Кружка «Песок»" data-price="1200">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/Керамическая тарелка с росписью.webp" alt="Керамическая тарелка с росписью" width="400" height="250">
+          <div class="card-body">
+            <h3>Тарелка «Волна»</h3>
+            <p class="meta">22 см, роспись ангобом</p>
+            <p class="price">1 600 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="plate" data-title="Тарелка «Волна»" data-price="1600">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/Керамическая ваза терракотового цвета.webp" alt="Керамическая ваза терракотового цвета" width="400" height="250">
+          <div class="card-body">
+            <h3>Ваза «Терра»</h3>
+            <p class="meta">Высота 20 см, матовая глазурь</p>
+            <p class="price">2 400 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="vase" data-title="Ваза «Терра»" data-price="2400">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/Керамическая пиала.webp" alt="Керамическая пиала" width="400" height="250">
+          <div class="card-body">
+            <h3>Пиала «Утро»</h3>
+            <p class="meta">450 мл, пищевая глазурь</p>
+            <p class="price">1 000 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="bowl" data-title="Пиала «Утро»" data-price="1000">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/набор из 2 чашек.jpg" alt="Набор из двух кружек" width="400" height="250">
+          <div class="card-body">
+            <h3>Набор «Пара»</h3>
+            <p class="meta">2 кружки по 300 мл</p>
+            <p class="price">2 200 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="set" data-title="Набор «Пара»" data-price="2200">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/Лепка кружки для новичков1.jpg" alt="Керамическая чашка для чая" width="400" height="250">
+          <div class="card-body">
+            <h3>Чашка «Чай»</h3>
+            <p class="meta">200 мл, тонкие стенки</p>
+            <p class="price">900 ₽</p>
+            <button class="btn" type="button" data-add-to-cart data-id="cup" data-title="Чашка «Чай»" data-price="900">В корзину</button>
+          </div>
+        </article>
+
+        </div>
+      </div>
+
+      <!-- КОРЗИНА (справа на ПК, блоком сверху на телефоне) -->
+      <aside class="cart-panel" id="cart" aria-label="Корзина">
+        <div class="cart-panel-head">
+          <h2>Корзина</h2>
+          <span class="cart-badge"><b data-cart-count>0</b> шт.</span>
+        </div>
+
+        <div id="cart-items" class="cart-items" aria-live="polite"></div>
+
+        <div class="cart-footer" id="cart-footer" hidden>
+          <div class="cart-row">
+            <span>Товары</span>
+            <span data-cart-subtotal>0 ₽</span>
+          </div>
+          <div class="cart-row cart-row--total">
+            <span>Итого</span>
+            <span data-cart-total>0 ₽</span>
+          </div>
+          <button class="btn btn--full" type="button" id="cart-checkout">Оформить</button>
+          <button class="btn btn--ghost btn--full" type="button" id="cart-clear">Очистить корзину</button>
+          <div id="cart-message" aria-live="polite"></div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2>Доставка и условия</h2>
+      <div class="grid grid-3">
+        <div class="feature"><b>Самовывоз</b>Из студии в Уфе, бесплатно.</div>
+        <div class="feature"><b>Курьер</b>По Уфе — 400 ₽, на следующий день.</div>
+        <div class="feature"><b>Упаковка</b>Каждое изделие в пузырчатой плёнке и коробке.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Глина</h4>
+        <p>Керамическая мастерская: мастер-классы и изделия ручной работы.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <p><a href="classes.html">Мастер-классы</a><br>
+        <a href="shop.html">Магазин</a><br>
+        <a href="prices.html">Цены</a><br>
+        <a href="blog.html">Статьи</a></p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Уфа, ул. ул, Белякова, 25<br>
+        Пн–Вс, 10:00–21:00<br>
+        <a href="about.html">О мастерской</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Керамическая мастерская «Глина». Выполнили Алексеева Милена и Баширова Ниля</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

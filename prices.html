@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Цены и абонементы — мастер-классы по керамике | «Глина»</title>
+<meta name="description" content="Цены на мастер-классы и абонементы. Калькулятор стоимости занятия по количеству человек. Скидка за группу от 6 человек.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Гли<span>на</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="classes.html">Мастер-классы</a></li>
+        <li><a href="shop.html">Магазин</a></li>
+        <li><a href="prices.html" aria-current="page">Цены</a></li>
+        <li><a href="blog.html">Статьи</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h1>Цены и абонементы</h1>
+      <p style="max-width:720px;color:var(--muted)">Разовая запись или абонемент — выбирайте под свой ритм. Все материалы и обжиг включены.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="plans">
+        <div class="plan">
+          <h3>Разовое занятие</h3>
+          <p class="plan-price">от 1 500 ₽</p>
+          <ul>
+            <li>Один мастер-класс</li>
+            <li>Все материалы и обжиг</li>
+            <li>Изделие через 7 дней</li>
+          </ul>
+          <a class="btn btn--ghost" href="classes.html">Выбрать МК</a>
+        </div>
+        <div class="plan plan--accent">
+          <h3>Абонемент на 4 занятия</h3>
+          <p class="plan-price">5 400 ₽</p>
+          <ul>
+            <li>4 любых мастер-класса</li>
+            <li>Скидка 10% от разовых</li>
+            <li>Действует 2 месяца</li>
+            <li>Приоритетная запись</li>
+          </ul>
+          <a class="btn" href="classes.html">Оформить</a>
+        </div>
+        <div class="plan">
+          <h3>Группа 6–8 человек</h3>
+          <p class="plan-price">−10%</p>
+          <ul>
+            <li>Скидка за группу</li>
+            <li>Можно выбрать любой МК</li>
+            <li>Отдельный мастер по запросу</li>
+          </ul>
+          <a class="btn btn--ghost" href="classes.html">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:640px">
+      <h2>Калькулятор стоимости</h2>
+      <p>Выберите мастер-класс и количество человек — посчитаем итог. От 6 человек действует скидка 10%.</p>
+      <form id="calc-form" novalidate>
+        <div class="form-row">
+          <label for="calc-mk">Мастер-класс</label>
+          <select id="calc-mk">
+            <option value="1800">Лепка кружки для новичков — 1 800 ₽</option>
+            <option value="2400">Гончарный круг: первый опыт — 2 400 ₽</option>
+            <option value="1500">Роспись тарелки глазурью — 1 500 ₽</option>
+            <option value="3200">Набор из двух чашек — 3 200 ₽</option>
+            <option value="4500">Чайник на круге — 4 500 ₽</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="calc-people">Количество человек</label>
+          <input type="number" id="calc-people" min="1" max="8" value="1" inputmode="numeric">
+          <span class="hint">От 1 до 8 человек.</span>
+        </div>
+        <p class="field-error" id="calc-error" aria-live="polite"></p>
+        <div class="calc-result" id="calc-result" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2>Что входит в стоимость</h2>
+      <div class="features">
+        <div class="feature"><b>Материалы</b>Глина, ангобы, глазурь, инструменты.</div>
+        <div class="feature"><b>Обжиг</b>Два обжига: утильный и глазурный.</div>
+        <div class="feature"><b>Мастер</b>Сопровождение на всех этапах.</div>
+        <div class="feature"><b>Упаковка</b>Бережная упаковка готового изделия.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Глина</h4>
+        <p>Керамическая мастерская: мастер-классы и изделия ручной работы.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <p><a href="classes.html">Мастер-классы</a><br>
+        <a href="shop.html">Магазин</a><br>
+        <a href="prices.html">Цены</a><br>
+        <a href="blog.html">Статьи</a></p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Уфа, ул. ул, Белякова, 25<br>
+        Пн–Вс, 10:00–21:00<br>
+        <a href="about.html">О мастерской</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Керамическая мастерская «Глина». Выполнили Алексеева Милена и Баширова Ниля</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

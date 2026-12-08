@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мастер-классы по керамике — расписание и запись | «Глина»</title>
+<meta name="description" content="Расписание мастер-классов по лепке, гончарному кругу и росписи. Фильтр по уровню и дате, цены и запись онлайн.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Гли<span>на</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="classes.html" aria-current="page">Мастер-классы</a></li>
+        <li><a href="shop.html">Магазин</a></li>
+        <li><a href="prices.html">Цены</a></li>
+        <li><a href="blog.html">Статьи</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <h1>Мастер-классы</h1>
+      <p style="max-width:720px;color:var(--muted)">Выберите уровень и дату — покажем подходящие занятия. Все материалы и обжиг включены в цену.</p>
+
+      <div class="filter-bar">
+        <div class="form-row">
+          <label for="filter-level">Уровень</label>
+          <select id="filter-level">
+            <option value="any">Любой</option>
+            <option value="beginner">Новичок</option>
+            <option value="middle">Средний</option>
+            <option value="advanced">Продвинутый</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="filter-date">Дата не раньше</label>
+          <input type="date" id="filter-date">
+        </div>
+        <div class="form-row" style="flex:0 0 auto">
+          <label>&nbsp;</label>
+          <button class="btn btn--ghost" type="button" id="filter-reset" hidden>Сбросить фильтр</button>
+        </div>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+
+      <div class="grid grid-3">
+        <article class="card" data-class-card data-level="beginner" data-date="2026-06-15">
+          <img src="img/Лепка кружки для новичков.jpg" alt="Лепка кружки для новичков" width="400" height="250">
+          <div class="card-body">
+            <h3>Лепка кружки для новичков</h3>
+            <p class="meta">15 июня, 11:00 · 2 часа · новичок</p>
+            <p class="price">1 800 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+        <article class="card" data-class-card data-level="beginner" data-date="2026-06-18">
+          <img src="img/Гончарный круг первый опыт.jpg" alt="Гончарный круг: первый опыт" width="400" height="250">
+          <div class="card-body">
+            <h3>Гончарный круг: первый опыт</h3>
+            <p class="meta">18 июня, 18:30 · 2,5 часа · новичок</p>
+            <p class="price">2 400 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+        <article class="card" data-class-card data-level="beginner" data-date="2026-06-21">
+          <img src="img/Роспись тарелки глазурью.png" alt="Роспись тарелки глазурью" width="400" height="250">
+          <div class="card-body">
+            <h3>Роспись тарелки глазурью</h3>
+            <p class="meta">21 июня, 12:00 · 1,5 часа · новичок</p>
+            <p class="price">1 500 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+        <article class="card" data-class-card data-level="middle" data-date="2026-06-25">
+          <img src="img/набор из 2 чашек.jpg" alt="Набор из двух чашек на гончарном круге" width="400" height="250">
+          <div class="card-body">
+            <h3>Набор из двух чашек</h3>
+            <p class="meta">25 июня, 18:00 · 3 часа · средний</p>
+            <p class="price">3 200 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+        <article class="card" data-class-card data-level="advanced" data-date="2026-06-28">
+          <img src="img/Чайник на гончарном круге.webp" alt="Чайник на гончарном круге" width="400" height="250">
+          <div class="card-body">
+            <h3>Чайник на круге</h3>
+            <p class="meta">28 июня, 11:00 · 4 часа · продвинутый</p>
+            <p class="price">4 500 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+        <article class="card" data-class-card data-level="middle" data-date="2026-07-02">
+          <img src="img/Роспись вазы ангобами.jpg" alt="Роспись вазы ангобами" width="400" height="250">
+          <div class="card-body">
+            <h3>Роспись вазы ангобами</h3>
+            <p class="meta">2 июля, 18:30 · 2 часа · средний</p>
+            <p class="price">2 200 ₽</p>
+            <a class="btn" href="class-detail.html">Подробнее и запись</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Глина</h4>
+        <p>Керамическая мастерская: мастер-классы и изделия ручной работы.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <p><a href="classes.html">Мастер-классы</a><br>
+        <a href="shop.html">Магазин</a><br>
+        <a href="prices.html">Цены</a><br>
+        <a href="blog.html">Статьи</a></p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Уфа, ул. ул, Белякова, 25<br>
+        Пн–Вс, 10:00–21:00<br>
+        <a href="about.html">О мастерской</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Керамическая мастерская «Глина». Выполнили Алексеева Милена и Баширова Ниля</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
